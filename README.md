@@ -35,14 +35,7 @@ Combines information from available modalities while considering input quality, 
 ### 5. Explainable AI
 Aims to make model outputs more understandable by showing modality contributions and relevant input features.
 
-### 6. Interactive 3D Brain Visualization
-Provides an educational exploration of:
-- Brain anatomy and movement-control pathways.
-- Substantia nigra and dopamine-producing neurons.
-- Dopamine signalling in healthy and Parkinson's-affected brains.
-- How neurological changes relate to motor symptoms.
-
-### 7. Severity Assessment
+### 6. Severity Assessment
 Explores indicators associated with symptom severity and functional impact. Model-estimated results are distinguished from clinical assessments.
 
 ---
